@@ -31,7 +31,7 @@ El comercio debe:
 | Java | 17 o superior |
 | Maven | 3.8+ |
 | Spring Boot | 3.x |
-| Base de datos | H2, MySQL o PostgreSQL |
+| Base de datos |    |
 
 ---
 
